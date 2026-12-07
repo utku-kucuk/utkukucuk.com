@@ -36,11 +36,11 @@ export const ui = {
     'about.p1':
       'I’m Utku — a backend engineer in Istanbul and a 2025 Computer Engineering graduate. I’ve built REST APIs and backend services with PHP (Laravel), Node.js/TypeScript and Python, and I’m focusing on Java and Spring Boot.',
     'about.p2':
-      'At Covalent, on corporate client projects and in a university UAV R&D team I’ve worked on Web3 data APIs, admin panels and image processing — and I care about the part after the merge too: containers, reverse proxies, CI/CD and logs.',
+      'On corporate client projects, in a university UAV R&D team and as a Covalent ambassador I’ve worked on admin panels, image processing and Web3 data — and I care about the part after the merge too: containers, reverse proxies, CI/CD and logs.',
     'about.p3':
-      'Right now I’m building a Spring Boot e-commerce backend and reviewing R&D projects at Zaim Teknopark.',
+      'Right now I’m building a Spring Boot e-commerce backend, reviewing R&D projects at Zaim Teknopark and running the web and data side of QTürkiye’s quantum community portal as a volunteer.',
     'about.now': 'Now',
-    'about.now.text': 'R&D Project Evaluator · Zaim Teknopark',
+    'about.now.text': 'R&D Project Evaluator at Zaim Teknopark · Volunteer at QTürkiye',
     'about.learning': 'Focus',
     'about.learning.text': 'Java & Spring Boot · AWS · Kubernetes',
     'about.education': 'Education',
@@ -126,11 +126,11 @@ export const ui = {
     'about.p1':
       'Ben Utku — İstanbul’da yaşayan, 2025 Bilgisayar Mühendisliği mezunu bir backend engineer’ım. PHP (Laravel), Node.js/TypeScript ve Python ile REST API’ler ve backend servisleri geliştirdim; odağım Java ve Spring Boot.',
     'about.p2':
-      'Covalent’te, kurumsal müşteri projelerinde ve bir üniversite İHA Ar-Ge takımında Web3 veri API’leri, yönetim panelleri ve görüntü işleme üzerinde çalıştım. Merge sonrasını da önemsiyorum: container’lar, reverse proxy’ler, CI/CD ve loglar.',
+      'Kurumsal müşteri projelerinde, bir üniversite İHA Ar-Ge takımında ve Covalent ambassador’ı olarak yönetim panelleri, görüntü işleme ve Web3 verisi üzerinde çalıştım. Merge sonrasını da önemsiyorum: container’lar, reverse proxy’ler, CI/CD ve loglar.',
     'about.p3':
-      'Şu anda bir Spring Boot e-ticaret backend’i geliştiriyor, Zaim Teknopark’ta Ar-Ge projelerini değerlendiriyorum.',
+      'Şu anda bir Spring Boot e-ticaret backend’i geliştiriyor, Zaim Teknopark’ta Ar-Ge projelerini değerlendiriyor ve QTürkiye’nin kuantum topluluk portalının web ve veri tarafını gönüllü olarak yürütüyorum.',
     'about.now': 'Şu an',
-    'about.now.text': 'Ar-Ge Proje Değerlendiricisi · Zaim Teknopark',
+    'about.now.text': 'Zaim Teknopark’ta Ar-Ge Proje Değerlendiricisi · QTürkiye’de gönüllü',
     'about.learning': 'Odak',
     'about.learning.text': 'Java & Spring Boot · AWS · Kubernetes',
     'about.education': 'Eğitim',

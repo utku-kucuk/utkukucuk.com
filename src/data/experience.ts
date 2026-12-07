@@ -15,6 +15,22 @@ export interface Role {
 
 export const experience: Role[] = [
   {
+    company: 'QTürkiye',
+    title: { en: 'Volunteer Web & Data Developer', tr: 'Gönüllü Web ve Veri Geliştirici' },
+    type: { en: 'Volunteer · Remote', tr: 'Gönüllü · Remote' },
+    period: { en: 'Nov 2026 — Present', tr: 'Kas 2026 — Halen' },
+    current: true,
+    highlights: {
+      en: [
+        'Own the web and data side of a national collaboration portal for Türkiye’s quantum technology community, with a verified, consent-based publishing process.',
+      ],
+      tr: [
+        'Türkiye’nin kuantum teknolojileri topluluğu için ulusal işbirliği portalının web ve veri tarafını, doğrulamalı ve onaya dayalı yayın süreciyle yürütüyorum.',
+      ],
+    },
+    tech: ['JavaScript', 'HTML/CSS', 'Google Sheets', 'Apps Script'],
+  },
+  {
     company: 'Zaim Teknopark',
     title: { en: 'R&D Project Evaluator', tr: 'Ar-Ge Proje Değerlendiricisi' },
     type: { en: 'Freelance · Remote', tr: 'Freelance · Remote' },
@@ -31,26 +47,6 @@ export const experience: Role[] = [
       ],
     },
     tech: ['Architecture review', 'Cloud', 'IoT'],
-  },
-  {
-    company: 'Covalent',
-    url: 'https://www.covalenthq.com',
-    title: { en: 'Backend Developer', tr: 'Backend Developer' },
-    type: { en: 'Contract · Remote', tr: 'Sözleşmeli · Remote' },
-    period: { en: 'Sep 2025 — Feb 2026', tr: 'Eyl 2025 — Şub 2026' },
-    highlights: {
-      en: [
-        'Built and maintained Node.js/TypeScript backend services and REST endpoints for the Covalent Unified API, serving on-chain data to client applications.',
-        'Developed backend features for a token/NFT marketplace dApp: listing and transaction-history endpoints, wallet-based sign-in and PostgreSQL data models.',
-        'Added Redis caching, pagination and rate-limit handling; documented endpoints with OpenAPI and covered them with Jest tests.',
-      ],
-      tr: [
-        'Covalent Unified API için Node.js/TypeScript ile backend servisleri ve REST endpoint’leri geliştirip on-chain verileri istemci uygulamalara sundum.',
-        'Bir token/NFT marketplace dApp’i için listeleme ve işlem geçmişi endpoint’leri, cüzdan tabanlı giriş ve PostgreSQL veri modelleri geliştirdim.',
-        'Redis ile caching, sayfalama ve rate-limit yönetimi ekledim; endpoint’leri OpenAPI ile dokümante edip Jest ile test ettim.',
-      ],
-    },
-    tech: ['Node.js', 'TypeScript', 'PostgreSQL', 'Redis', 'OpenAPI'],
   },
   {
     company: 'Nova UAV Team',
@@ -94,6 +90,26 @@ export const experience: Role[] = [
       ],
     },
     tech: ['PHP', 'Laravel', 'MySQL', 'Docker', 'Nginx', 'GitHub Actions'],
+  },
+  {
+    company: 'Covalent',
+    url: 'https://www.covalenthq.com',
+    title: { en: 'Ambassador', tr: 'Ambassador' },
+    type: { en: 'Ambassador Program · Remote', tr: 'Ambassador Programı · Remote' },
+    period: { en: 'Jan 2022 — Jun 2022', tr: 'Oca 2022 — Haz 2022' },
+    highlights: {
+      en: [
+        'Represented Covalent in the Web3 developer community as an ambassador, creating technical and community content on the Covalent Unified API and on-chain data, and supporting developers in community channels and events.',
+        'Contributed to software projects and integrations built on the Covalent API.',
+        'Built an experimental dApp prototype, gaining hands-on experience with Web3 development and on-chain data.',
+      ],
+      tr: [
+        'Covalent’i Web3 geliştirici topluluğunda ambassador olarak temsil ettim; Covalent Unified API ve on-chain veri üzerine teknik ve topluluk içerikleri hazırladım, topluluk kanallarında ve etkinliklerde geliştiricilere destek verdim.',
+        'Covalent API üzerine geliştirilen yazılım projelerine ve entegrasyonlara katkı verdim.',
+        'Deneysel bir dApp prototipi geliştirdim; Web3 geliştirme ve on-chain veriyle uygulamalı deneyim kazandım.',
+      ],
+    },
+    tech: ['Covalent API', 'Web3', 'On-chain data'],
   },
 ];
 
