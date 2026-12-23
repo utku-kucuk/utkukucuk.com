@@ -49,6 +49,26 @@ export const experience: Role[] = [
     tech: ['Architecture review', 'Cloud', 'IoT'],
   },
   {
+    company: 'Covalent',
+    url: 'https://www.covalenthq.com',
+    title: { en: 'Backend Developer', tr: 'Backend Developer' },
+    type: { en: 'Contract · Remote', tr: 'Sözleşmeli · Remote' },
+    period: { en: 'Sep 2025 — Feb 2026', tr: 'Eyl 2025 — Şub 2026' },
+    highlights: {
+      en: [
+        'Built Node.js/TypeScript REST services on the Covalent Unified API for on-chain data.',
+        'Added PostgreSQL storage, Redis caching, pagination and rate-limit retries.',
+        'Wrote OpenAPI docs and Jest tests, fixed bugs, shipped via PR code reviews.',
+      ],
+      tr: [
+        'Covalent Unified API üzerinde on-chain veri sunan Node.js/TypeScript REST servisleri geliştirdim.',
+        'PostgreSQL, Redis cache, sayfalama ve rate-limit retry ekledim.',
+        'OpenAPI dokümanı ve Jest testleri yazdım, hata düzelttim, PR code review ile teslim ettim.',
+      ],
+    },
+    tech: ['Node.js', 'TypeScript', 'PostgreSQL', 'Redis', 'OpenAPI', 'Jest'],
+  },
+  {
     company: 'Nova UAV Team',
     title: {
       en: 'Software Developer — Computer Vision',
@@ -90,26 +110,6 @@ export const experience: Role[] = [
       ],
     },
     tech: ['PHP', 'Laravel', 'MySQL', 'Docker', 'Nginx', 'GitHub Actions'],
-  },
-  {
-    company: 'Covalent',
-    url: 'https://www.covalenthq.com',
-    title: { en: 'Ambassador', tr: 'Ambassador' },
-    type: { en: 'Ambassador Program · Remote', tr: 'Ambassador Programı · Remote' },
-    period: { en: 'Jan 2022 — Jun 2022', tr: 'Oca 2022 — Haz 2022' },
-    highlights: {
-      en: [
-        'Represented Covalent in the Web3 developer community as an ambassador, creating technical and community content on the Covalent Unified API and on-chain data, and supporting developers in community channels and events.',
-        'Contributed to software projects and integrations built on the Covalent API.',
-        'Built an experimental dApp prototype, gaining hands-on experience with Web3 development and on-chain data.',
-      ],
-      tr: [
-        'Covalent’i Web3 geliştirici topluluğunda ambassador olarak temsil ettim; Covalent Unified API ve on-chain veri üzerine teknik ve topluluk içerikleri hazırladım, topluluk kanallarında ve etkinliklerde geliştiricilere destek verdim.',
-        'Covalent API üzerine geliştirilen yazılım projelerine ve entegrasyonlara katkı verdim.',
-        'Deneysel bir dApp prototipi geliştirdim; Web3 geliştirme ve on-chain veriyle uygulamalı deneyim kazandım.',
-      ],
-    },
-    tech: ['Covalent API', 'Web3', 'On-chain data'],
   },
 ];
 
