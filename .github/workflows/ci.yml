@@ -44,7 +44,7 @@ jobs:
         with:
           name: dist
           path: dist
-      - uses: treosh/lighthouse-ci-action@12.6.2
+      - uses: treosh/lighthouse-ci-action@13.9.0
         with:
           configPath: ./lighthouserc.json
           uploadArtifacts: true
